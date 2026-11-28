@@ -43,4 +43,34 @@ Base URL: `http://localhost:8000/api/services.php`
 ```
 
 ## Screenshot
-Tambahkan screenshot halaman website dan hasil pengujian API pada bagian ini sebelum mengumpulkan tugas.
+
+## Dokumentasi Project 1 - Website
+
+### 1. Homepage
+![Homepage](screenshots/01-homepage.png)
+
+### 2. Detail Layanan
+![Detail](screenshots/02-detail.png)
+
+### 3. Login
+![Login](screenshots/03-login.png)
+
+### 4. Registrasi
+![Register](screenshots/04-register.png)
+
+### 5. Menu Utama
+![Menu](screenshots/05-menu.png)
+
+## Dokumentasi Project 2 - CRUD API
+
+### 1. GET - Membaca Data
+![GET](screenshots/06-get.png)
+
+### 2. POST - Menambahkan Data
+![POST](screenshots/07-post.png)
+
+### 3. PUT - Mengubah Data
+![PUT](screenshots/08-put.png)
+
+### 4. DELETE - Menghapus Data
+![DELETE](screenshots/09-delete.png)
