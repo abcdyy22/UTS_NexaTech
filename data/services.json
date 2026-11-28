@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Web Development",
+        "icon": "bi-code-slash",
+        "summary": "Pembuatan website modern, responsif, dan mudah digunakan.",
+        "description": "NexaTech mengembangkan website company profile, landing page, dan sistem web sesuai kebutuhan bisnis. Website dirancang agar mudah diakses melalui komputer maupun ponsel.",
+        "benefits": [
+            "Tampilan responsif di berbagai perangkat",
+            "Struktur website mudah dikembangkan",
+            "Membantu memperkuat kehadiran digital bisnis"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Mobile Application",
+        "icon": "bi-phone",
+        "summary": "Pengembangan aplikasi mobile untuk Android dan iOS.",
+        "description": "Kami membantu merancang aplikasi mobile yang memudahkan pelanggan mengakses layanan bisnis kapan saja melalui perangkat mereka.",
+        "benefits": [
+            "Akses layanan lebih praktis",
+            "Pengalaman pengguna yang nyaman",
+            "Fitur disesuaikan dengan kebutuhan"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "UI/UX Design",
+        "icon": "bi-palette",
+        "summary": "Desain antarmuka dan pengalaman pengguna yang intuitif.",
+        "description": "Layanan UI/UX berfokus pada kebutuhan pengguna melalui riset sederhana, wireframe, prototipe, dan desain visual yang konsisten.",
+        "benefits": [
+            "Navigasi lebih mudah dipahami",
+            "Tampilan konsisten dan menarik",
+            "Alur penggunaan lebih efektif"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "IT Consulting",
+        "icon": "bi-lightbulb",
+        "summary": "Konsultasi teknologi untuk mendukung proses bisnis.",
+        "description": "Tim kami membantu mengidentifikasi kebutuhan teknologi dan memberikan rekomendasi solusi digital yang sesuai dengan tujuan organisasi.",
+        "benefits": [
+            "Membantu menentukan prioritas teknologi",
+            "Memberikan rekomendasi yang terarah",
+            "Mendukung efisiensi proses kerja"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Digital Marketing",
+        "icon": "bi-megaphone",
+        "summary": "Strategi pemasaran digital untuk menjangkau lebih banyak pelanggan.",
+        "description": "Kami membantu bisnis membangun strategi konten dan kampanye digital agar komunikasi dengan calon pelanggan menjadi lebih terarah.",
+        "benefits": [
+            "Meningkatkan jangkauan promosi",
+            "Komunikasi merek lebih konsisten",
+            "Mendukung evaluasi kampanye"
+        ]
+    }
+]

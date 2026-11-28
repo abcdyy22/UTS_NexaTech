@@ -1,0 +1,14 @@
+body { background: #f7f9fc; color: #172033; }
+.navbar-brand { letter-spacing: -.5px; font-size: 1.35rem; }
+.hero-section { background: linear-gradient(120deg, #eef4ff, #f8faff); border: 1px solid #e4ecff; }
+.hero-art { min-height: 230px; border-radius: 28px; background: linear-gradient(135deg, #0d6efd, #082c68); color: white; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:12px; box-shadow: 0 18px 40px rgba(13,110,253,.2); }
+.hero-art i { font-size: 6rem; }
+.hero-art span { font-size: .75rem; letter-spacing: 3px; }
+.service-card { transition: transform .2s ease, box-shadow .2s ease; }
+.service-card:hover { transform: translateY(-5px); box-shadow: 0 1rem 2rem rgba(20,40,80,.10) !important; }
+.service-icon { width: 58px; height: 58px; border-radius: 17px; display:grid; place-items:center; color:#0d6efd; background:#e8f1ff; font-size:1.7rem; }
+.stat-box { padding: 22px; text-align:center; border-radius:18px; background:white; box-shadow:0 4px 18px rgba(20,40,80,.05); }
+.stat-box h3 { color:#0d6efd; font-weight:800; margin-bottom:4px; }
+.stat-box p { color:#6c757d; margin:0; }
+.site-footer { background:#101d36; color:white; }
+.site-footer small { color:#c6d1e5; }
